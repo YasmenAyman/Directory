@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+	<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Directory</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- bootstrap rtl  -->
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.rtl.min.css" integrity="sha384-gXt9imSW0VcJVHezoNQsP+TNrjYXoGcrqBZJpry9zJt8PCQjobwmhMGaDHTASo9N" crossorigin="anonymous"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"/>
+    <link href="css/main.css" rel="stylesheet" media="all">
+    <link href="css/animate.css" rel="stylesheet" media="all">
+    <link href="fonts/fontawesome-free-5.0.8/web-fonts-with-css/css/fontawesome-all.min.css" rel="stylesheet" media="all">
+    <!-- Add Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+    <!-- add Nunito+Sans font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-dark" id="header">
+  <div class="container">
+    <a class="navbar-brand" href="javascript:void(0)"><img src="images/logo.png"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"><i class="bi bi-list"></i></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav">
+        <li class="nav-item active">
+          <a class="nav-link" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Listing</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Pricing</a>
+        </li>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Pages
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                <li><a class="dropdown-item" href="#">page 1</a></li>
+                <li><a class="dropdown-item" href="#">page 2</a></li>
+                <li><a class="dropdown-item" href="#">page 3</a></li>
+            </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Contact</a>
+        </li>
+      </ul>
+    </div>
+    <div class="ms-auto d-flex nav_left">
+          <a href="#" class="btn btn-primary ms-auto">Sign In</a>
+          <!-- <div class="ms-auto">
+              <a href="#" class="btn btn-primary">Logout</a>
+              <img src="images/user.png" class="login_user ms-2">
+          </div> -->
+          <div class="dropdown">
+            <button class="btn btn-dark dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                <img src="images/en_flag.svg" alt="US Flag" class="flag-icon">
+                Eng
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <img src="images/en_flag.svg" alt="US Flag" class="flag-icon">
+                        English
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <img src="images/flag_ar.webp" alt="arabic Flag" class="flag-icon">
+                        Arabic
+                    </a>
+                </li>
+            </ul>
+        </div>
+      </div>
+  </div>
+</nav>
+<!-- end nav -->
+
+<!-- sub_head section -->
+<section class="sub_head-section">
+    <div class="container text-center">
+        <h1 class="text-white mb-3">Listing</h1>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center">
+                <li class="breadcrumb-item"><a href="#" class="text-white">Home</a></li>
+                <li class="breadcrumb-item active text-white" aria-current="page">Listing</li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<div class="hero hero_form py-4">
+    <div class="container">
+        <form class="d-flex justify-content-between align-items-center w-100">
+            <div class="form-group">
+                <input type="text" class="form-control form-control-lg me-2" placeholder="Search by ads title, keyword...">
+                <i class="bi bi-search"></i>
+            </div>
+            <div class="form-group">
+                <input type="text" class="form-control form-control-lg me-2" placeholder="Locations">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="form-group">
+                <select class="form-select form-select-lg me-2">
+                    <option selected>Select Category</option>
+                    <option value="1">Mobiles</option>
+                    <option value="2">Electronics</option>
+                    <option value="3">Vehicles</option>
+                </select>
+                <i class="bi bi-stack"></i>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg"><i class="bi bi-search"></i>Search</button>
+        </form>
+    </div>
+</div>
+
+<div class="results-summary">
+            <div class="container d-flex justify-content-between align-items-center py-3">
+                <!-- Results Summary -->
+                <div>
+                    <span class="fw-bold fs-5">574,395</span> <span class="text-muted">Results Found</span>
+                </div>
+                <!-- Sorting and Pagination Controls -->
+                <div class="d-flex align-items-center gap-3">
+                    <div class="dropdown">
+                        <button class="btn btn-light dropdown-toggle" type="button" id="sortDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                            Latest
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="sortDropdown">
+                            <li><a class="dropdown-item" href="#">Latest</a></li>
+                            <li><a class="dropdown-item" href="#">Oldest</a></li>
+                            <li><a class="dropdown-item" href="#">Popular</a></li>
+                        </ul>
+                    </div>
+                    <div class="dropdown">
+                        <button class="btn btn-light dropdown-toggle" type="button" id="paginationDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                            21 per page
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="paginationDropdown">
+                            <li><a class="dropdown-item" href="#">10 per page</a></li>
+                            <li><a class="dropdown-item" href="#">21 per page</a></li>
+                            <li><a class="dropdown-item" href="#">50 per page</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+<section class="listing p-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-3">
+                <aside class="filter-sidebar">
+    <!-- Category Filter -->
+    <div class="filter-group mb-4">
+        <h6 class="filter-title d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#categoryFilter" aria-expanded="true" aria-controls="categoryFilter">
+            Category
+            <i class="bi bi-chevron-down"></i>
+        </h6>
+        <div id="categoryFilter" class="collapse show">
+            <ul class="list-unstyled filter-list">
+                <!-- Mobile -->
+                <li>
+                    <label class="d-flex align-items-center">
+                        <i class="bi bi-phone me-2"></i> Mobile
+                    </label>
+                </li>
+                <!-- Electronics -->
+                <li>
+                    <div>
+                        <label class="d-flex align-items-center justify-content-between" data-bs-toggle="collapse" data-bs-target="#electronicsSubcategories" aria-expanded="true" aria-controls="electronicsSubcategories">
+                            <span>
+                                <i class="bi bi-tv me-2"></i> Electronics
+                            </span>
+                            <i class="bi bi-chevron-down"></i>
+                        </label>
+                        <div id="electronicsSubcategories" class="collapse show ms-3">
+                            <ul class="list-unstyled subcat">
+                                <li>
+                                    <label class="d-flex align-items-center">
+                                        <input type="checkbox" class="form-check-input me-2"> Desktop Computers
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="d-flex align-items-center">
+                                        <input type="checkbox" class="form-check-input me-2"> Laptops
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="d-flex align-items-center">
+                                        <input type="checkbox" class="form-check-input me-2"> TVs & Video Accessories
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="d-flex align-items-center">
+                                        <input type="checkbox" class="form-check-input me-2"> Cameras & Accessories
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="d-flex align-items-center">
+                                        <input type="checkbox" class="form-check-input me-2"> Audio & Sound Systems
+                                    </label>
+                                </li>
+                                <li>
+                                    <label class="d-flex align-items-center">
+                                        <input type="checkbox" class="form-check-input me-2"> Other Electronics
+                                    </label>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </li>
+                <!-- Vehicles -->
+                <li>
+                    <label class="d-flex align-items-center">
+                        <i class="bi bi-car-front me-2"></i> Vehicles
+                    </label>
+                </li>
+                <!-- Property -->
+                <li>
+                    <label class="d-flex align-items-center">
+                        <i class="bi bi-house me-2"></i> Property
+                    </label>
+                </li>
+                <!-- Essentials -->
+                <li>
+                    <label class="d-flex align-items-center">
+                        <i class="bi bi-wrench me-2"></i> Essentials
+                    </label>
+                </li>
+                <!-- Home & Living -->
+                <li>
+                    <label class="d-flex align-items-center">
+                        <i class="bi bi-house-door me-2"></i> Home & Living
+                    </label>
+                </li>
+                <!-- Business Industry -->
+                <li>
+                    <label class="d-flex align-items-center">
+                        <i class="fas fa-handshake me-2"></i> Business Industry
+                    </label>
+                </li>
+                <!-- Education -->
+                <li>
+                    <label class="d-flex align-items-center">
+                        <i class="fas fa-graduation-cap me-2"></i> Education
+                    </label>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Seller Type Filter -->
+    <div class="filter-group mb-4">
+        <h6 class="filter-title d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#sellerTypeFilter" aria-expanded="true" aria-controls="sellerTypeFilter">
+            Seller Type
+            <i class="bi bi-chevron-down"></i>
+        </h6>
+        <div id="sellerTypeFilter" class="collapse show">
+            <ul class="list-unstyled filter-list">
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="radio" name="sellerType" class="form-check-input me-2"> Member
+                    </label>
+                </li>
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="radio" name="sellerType" class="form-check-input me-2"> Non-Member
+                    </label>
+                </li>
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="radio" name="sellerType" class="form-check-input me-2"> Verified Seller
+                    </label>
+                </li>
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="radio" name="sellerType" class="form-check-input me-2"> Visitors
+                    </label>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Condition Filter -->
+    <div class="filter-group mb-4">
+        <h6 class="filter-title d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#conditionFilter" aria-expanded="true" aria-controls="conditionFilter">
+            Condition
+            <i class="bi bi-chevron-down"></i>
+        </h6>
+        <div id="conditionFilter" class="collapse show">
+            <ul class="list-unstyled filter-list">
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="radio" name="condition" class="form-check-input me-2"> Any
+                    </label>
+                </li>
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="radio" name="condition" class="form-check-input me-2"> New
+                    </label>
+                </li>
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="radio" name="condition" class="form-check-input me-2"> Used
+                    </label>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Top Location Filter -->
+    <div class="filter-group mb-4">
+        <h6 class="filter-title d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#topLocationFilter" aria-expanded="true" aria-controls="topLocationFilter">
+            Top Location
+            <i class="bi bi-chevron-down"></i>
+        </h6>
+        <div id="topLocationFilter" class="collapse show">
+            <ul class="list-unstyled filter-list">
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="checkbox" class="form-check-input me-2"> Dhaka, Bangladesh
+                    </label>
+                </li>
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="checkbox" class="form-check-input me-2"> Minnesota, USA
+                    </label>
+                </li>
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="checkbox" class="form-check-input me-2"> Wisconsin, USA
+                    </label>
+                </li>
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="checkbox" class="form-check-input me-2"> New York, USA
+                    </label>
+                </li>
+                <li>
+                    <label class="d-flex align-items-center">
+                        <input type="checkbox" class="form-check-input me-2"> New Mexico, USA
+                    </label>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Location Radius Filter -->
+    <div class="filter-group mb-4">
+        <h6 class="filter-title d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#locationRadiusCollapse" aria-expanded="true" aria-controls="locationRadiusCollapse">
+            LOCATION RADIUS <span>32 miles</span>
+            <i class="bi bi-chevron-down"></i>
+        </h6>
+        <div class="collapse show" id="locationRadiusCollapse">
+            <div class="range-slider mt-4 mb-3">
+                <div class="d-flex align-items-center">
+                    <input type="range" min="1" max="100" value="32" class="form-range me-3" id="locationRadius">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Price Range Filter -->
+    <div class="filter-group mb-4">
+        <h6 class="filter-title d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#priceRangeCollapse" aria-expanded="true" aria-controls="priceRangeCollapse">
+            PRICES
+            <i class="bi bi-chevron-down"></i>
+        </h6>
+        <div class="collapse show" id="priceRangeCollapse">
+        <div class="range-slider mt-4 mb-3">
+            <div class="d-flex align-items-center mb-3">
+                <input type="text" id="minPrice" class="form-control text-center me-2" value="150 USD" readonly>
+                <input type="text" id="maxPrice" class="form-control text-center" value="670.00 USD" readonly>
+            </div>
+            <div class="position-relative">
+                <input type="range" id="priceRangeMin" min="0" max="1000" value="150" class="form-range">
+                <input type="range" id="priceRangeMax" min="0" max="1000" value="670" class="form-range">
+                <div class="slider-track"></div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+</aside>
+
+<div class="banner mt-3">
+    <img src="images/Ads2.png">
+    <div class="text">
+        <h3>All Your Music.<br><span>Anytime, anywhere.</span></h3>
+        <a href="#" class="btn">Registr Now</a>
+    </div>
+</div>
+
+            </div>
+            <div class="col-lg-9">
+                <div class="row g-4">
+                    <!-- Ad Card 1 -->
+                    <div class="col-md-4">
+                        <div class="ad-card vertical">
+                            <div class="badge urgent">Urgent</div>
+                            <img src="images/img3.png" alt="Toyota Fielder" class="rounded-top img-fluid">
+                            <div class="content p-3">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Education</span>
+                                <h5 class="mt-3 mb-3">Toyota Fielder G HYBRID WXB PE...</h5>
+                                <div class="d-flex justify-content-between align-items-center card_bottom">
+                                    <ul class="list-inline text-muted small mb-2">
+                                        <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="text-danger">$220.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Ad Card 2 -->
+                    <div class="col-md-4">
+                        <div class="ad-card vertical">
+                            <img src="images/img4.png" alt="Canon EOS Rebel" class="rounded-top img-fluid">
+                            <div class="content p-3">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Vehicles</span>
+                                <h5 class="mt-3 mb-3">Canon EOS Rebel SL3 / EOS 250D</h5>
+                                <div class="d-flex justify-content-between align-items-center card_bottom">
+                                    <ul class="list-inline text-muted small mb-2">
+                                        <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="text-danger">$220.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Ad Card 3 -->
+                    <div class="col-md-4">
+                        <div class="ad-card vertical">
+                            <img src="images/img5.png" alt="iPhone 7 Plus" class="rounded-top img-fluid">
+                            <div class="content p-3">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Education</span>
+                                <h5 class="mt-3 mb-3">Apple iPhone 7 Plus (32 GB) Hot...</h5>
+                                <div class="d-flex justify-content-between align-items-center card_bottom">
+                                    <ul class="list-inline text-muted small mb-2">
+                                        <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="text-danger">$220.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Ad Card 4 -->
+                    <div class="col-md-4">
+                        <div class="ad-card vertical">
+                            <div class="badge urgent">Urgent</div>
+                            <img src="images/img6.png" alt="Dormak Lift" class="rounded-top img-fluid">
+                            <div class="content p-3">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Business Industry</span>
+                                <h5 class="mt-3 mb-3">DORMAK Lift, 06 Person 07 Stops</h5>
+                                <div class="d-flex justify-content-between align-items-center card_bottom">
+                                    <ul class="list-inline text-muted small mb-2">
+                                        <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="text-danger">$220.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Ad Card 1 -->
+                    <div class="col-md-4">
+                        <div class="ad-card vertical">
+                            <div class="badge urgent">Urgent</div>
+                            <img src="images/img3.png" alt="Toyota Fielder" class="rounded-top img-fluid">
+                            <div class="content p-3">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Education</span>
+                                <h5 class="mt-3 mb-3">Toyota Fielder G HYBRID WXB PE...</h5>
+                                <div class="d-flex justify-content-between align-items-center card_bottom">
+                                    <ul class="list-inline text-muted small mb-2">
+                                        <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="text-danger">$220.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Ad Card 2 -->
+                    <div class="col-md-4">
+                        <div class="ad-card vertical">
+                            <img src="images/img4.png" alt="Canon EOS Rebel" class="rounded-top img-fluid">
+                            <div class="content p-3">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Vehicles</span>
+                                <h5 class="mt-3 mb-3">Canon EOS Rebel SL3 / EOS 250D</h5>
+                                <div class="d-flex justify-content-between align-items-center card_bottom">
+                                    <ul class="list-inline text-muted small mb-2">
+                                        <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="text-danger">$220.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Ad Card 3 -->
+                    <div class="col-md-4">
+                        <div class="ad-card vertical">
+                            <img src="images/img5.png" alt="iPhone 7 Plus" class="rounded-top img-fluid">
+                            <div class="content p-3">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Education</span>
+                                <h5 class="mt-3 mb-3">Apple iPhone 7 Plus (32 GB) Hot...</h5>
+                                <div class="d-flex justify-content-between align-items-center card_bottom">
+                                    <ul class="list-inline text-muted small mb-2">
+                                        <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="text-danger">$220.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Ad Card 4 -->
+                    <div class="col-md-4">
+                        <div class="ad-card vertical">
+                            <div class="badge urgent">Urgent</div>
+                            <img src="images/img6.png" alt="Dormak Lift" class="rounded-top img-fluid">
+                            <div class="content p-3">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Business Industry</span>
+                                <h5 class="mt-3 mb-3">DORMAK Lift, 06 Person 07 Stops</h5>
+                                <div class="d-flex justify-content-between align-items-center card_bottom">
+                                    <ul class="list-inline text-muted small mb-2">
+                                        <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                                    </ul>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="text-danger">$220.00</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer-section py-5 text-light">
+    <div class="container">
+        <div class="row gy-4">
+            <!-- Logo and Address -->
+            <div class="col-md-3">
+                <img src="images/logo.png" class="footer_logo">
+                <p class="text-white">
+                    4517 Washington Ave. Manchester,
+                    Kentucky 39495<br>
+                    Phone: (405) 555-0128<br>
+                    Mail: <a href="mailto:adfinity@gmail.com" class="text-light">adfinity@gmail.com</a>
+                </p>
+            </div>
+            <!-- Supports Links -->
+            <div class="col-md-2">
+                <h6 class="text-white">Supports</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light">Contact</a></li>
+                    <li><a href="#" class="text-light">FAQs</a></li>
+                    <li><a href="#" class="text-light">Pricing Plans</a></li>
+                    <li><a href="#" class="text-light">Sitemap</a></li>
+                </ul>
+            </div>
+            <!-- Quick Links -->
+            <div class="col-md-2">
+                <h6 class="text-white">Quick Links</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="#" class="text-light">About</a></li>
+                    <li><a href="#" class="text-light">Get Membership</a></li>
+                    <li><a href="#" class="text-light">Post a Ads</a></li>
+                    <li><a href="#" class="text-light">Blog</a></li>
+                </ul>
+            </div>
+            <!-- Categories -->
+            <div class="col-md-2">
+                <h6 class="text-white">Category</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="#" class="text-light">Mobile</a></li>
+                    <li><a href="#" class="text-light">Electronics</a></li>
+                    <li><a href="#" class="text-light">Vehicles</a></li>
+                    <li><a href="#" class="text-light">Property</a></li>
+                </ul>
+            </div>
+            <!-- Download App & Social Media -->
+            <div class="col-md-3">
+                <h6 class="text-white">Download our app</h6>
+                <div class="d-flex align-items-center mb-4">
+                    <a href="#" class="me-2">
+                        <img src="images/google_play.png" alt="Google Play" class="img-fluid">
+                    </a>
+                    <a href="#">
+                        <img src="images/App_Store.png" alt="App Store" class="img-fluid">
+                    </a>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="text-light me-2"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-youtube"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-light"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Copyright Section -->
+<div class="copyright-section py-4 text-muted">
+    <div class="container d-flex justify-content-between align-items-center">
+        <p class="mb-0 small">
+            Adfinity - Classified Listing © 2024. Design by <a href="#" class="text-dark">TQniait</a>.
+        </p>
+        <ul class="list-inline mb-0 small">
+            <li class="list-inline-item">
+                <a href="#">Privacy Policy</a>
+            </li>
+            <li class="list-inline-item">|</li>
+            <li class="list-inline-item">
+                <a href="#">Terms & Conditions</a>
+            </li>
+        </ul>
+        <a href="#header" class="btn totop"><i class="bi bi-arrow-up-short"></i></a>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="js/wow.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/owl.carousel2.thumbs@0.1.8/dist/owl.carousel2.thumbs.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

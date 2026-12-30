@@ -1,0 +1,1097 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+	<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Directory</title>
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"> -->
+    <!-- bootstrap rtl  -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.rtl.min.css" integrity="sha384-gXt9imSW0VcJVHezoNQsP+TNrjYXoGcrqBZJpry9zJt8PCQjobwmhMGaDHTASo9N" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"/>
+    <link href="css/main.css" rel="stylesheet" media="all">
+    <link href="css/animate.css" rel="stylesheet" media="all">
+    <link href="fonts/fontawesome-free-5.0.8/web-fonts-with-css/css/fontawesome-all.min.css" rel="stylesheet" media="all">
+    <!-- Add Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+    <!-- add Nunito+Sans font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg" id="header">
+  <div class="container">
+    <a class="navbar-brand" href="javascript:void(0)"><img src="images/logo.png"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"><i class="bi bi-list"></i></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav">
+        <li class="nav-item active">
+          <a class="nav-link" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Listing</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Pricing</a>
+        </li>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Pages
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                <li><a class="dropdown-item" href="#">page 1</a></li>
+                <li><a class="dropdown-item" href="#">page 2</a></li>
+                <li><a class="dropdown-item" href="#">page 3</a></li>
+            </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Contact</a>
+        </li>
+      </ul>
+    </div>
+    <div class="ms-auto d-flex nav_left">
+          <a href="#" class="btn btn-primary ms-auto">Sign In</a>
+          <!-- <div class="ms-auto">
+              <a href="#" class="btn btn-primary">Logout</a>
+              <img src="images/user.png" class="login_user ms-2">
+          </div> -->
+          <div class="dropdown">
+            <button class="btn btn-dark dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                <img src="images/en_flag.svg" alt="US Flag" class="flag-icon">
+                Eng
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <img src="images/en_flag.svg" alt="US Flag" class="flag-icon">
+                        English
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <img src="images/flag_ar.webp" alt="arabic Flag" class="flag-icon">
+                        Arabic
+                    </a>
+                </li>
+            </ul>
+        </div>
+      </div>
+  </div>
+</nav>
+<!-- end nav -->
+
+<!-- Hero Section -->
+<div class="hero_slider owl-carousel owl-theme">
+    <div class="item">
+        <div class="hero bg-dark text-white text-center" style="background: url('images/hero_bg.png') no-repeat center center/cover;">
+            <div class="container d-flex flex-column justify-content-center align-items-center h-100">
+                <h1 class="display-4 fw-bold mb-4">Browse over 95,00,000 classified ads listing.</h1>
+                <form class="d-flex justify-content-between align-items-center w-100 mb-5">
+                    <div class="form-group">
+                        <input type="text" class="form-control form-control-lg me-2" placeholder="Search by ads title, keyword...">
+                        <i class="bi bi-search"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control form-control-lg me-2" placeholder="Locations">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-select form-select-lg me-2">
+                            <option selected>Select Category</option>
+                            <option value="1">Mobiles</option>
+                            <option value="2">Electronics</option>
+                            <option value="3">Vehicles</option>
+                        </select>
+                        <i class="bi bi-stack"></i>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg"><i class="bi bi-search"></i>Search</button>
+                </form>
+                <div class="row w-100 text-center">
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-phone fs-2"></i>
+                            <h6>Mobiles</h6>
+                            <small class="text-muted">69,590 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-tv fs-2"></i>
+                            <h6>Electronics</h6>
+                            <small class="text-muted">65,401 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-car-front fs-2"></i>
+                            <h6>Vehicles</h6>
+                            <small class="text-muted">24,296 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-house fs-2"></i>
+                            <h6>Property</h6>
+                            <small class="text-muted">15,374 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-wrench fs-2"></i>
+                            <h6>Essentials</h6>
+                            <small class="text-muted">4,391 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-house-door fs-2"></i>
+                            <h6>Home & Living</h6>
+                            <small class="text-muted">1,884 ads</small>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="item">
+        <div class="hero bg-dark text-white text-center" style="background: url('images/hero_bg.png') no-repeat center center/cover;">
+            <div class="container d-flex flex-column justify-content-center align-items-center h-100">
+                <h1 class="display-4 fw-bold mb-4">Browse over 95,00,000 classified ads listing.</h1>
+                <form class="d-flex justify-content-between align-items-center w-100 mb-5">
+                    <div class="form-group">
+                        <input type="text" class="form-control form-control-lg me-2" placeholder="Search by ads title, keyword...">
+                        <i class="bi bi-search"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control form-control-lg me-2" placeholder="Locations">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-select form-select-lg me-2">
+                            <option selected>Select Category</option>
+                            <option value="1">Mobiles</option>
+                            <option value="2">Electronics</option>
+                            <option value="3">Vehicles</option>
+                        </select>
+                        <i class="bi bi-stack"></i>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg"><i class="bi bi-search"></i>Search</button>
+                </form>
+                <div class="row w-100 text-center">
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-phone fs-2"></i>
+                            <h6>Mobiles</h6>
+                            <small class="text-muted">69,590 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-tv fs-2"></i>
+                            <h6>Electronics</h6>
+                            <small class="text-muted">65,401 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-car-front fs-2"></i>
+                            <h6>Vehicles</h6>
+                            <small class="text-muted">24,296 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-house fs-2"></i>
+                            <h6>Property</h6>
+                            <small class="text-muted">15,374 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-wrench fs-2"></i>
+                            <h6>Essentials</h6>
+                            <small class="text-muted">4,391 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-house-door fs-2"></i>
+                            <h6>Home & Living</h6>
+                            <small class="text-muted">1,884 ads</small>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="item">
+        <div class="hero bg-dark text-white text-center" style="background: url('images/hero_bg.png') no-repeat center center/cover;">
+            <div class="container d-flex flex-column justify-content-center align-items-center h-100">
+                <h1 class="display-4 fw-bold mb-4">Browse over 95,00,000 classified ads listing.</h1>
+                <form class="d-flex justify-content-between align-items-center w-100 mb-5">
+                    <div class="form-group">
+                        <input type="text" class="form-control form-control-lg me-2" placeholder="Search by ads title, keyword...">
+                        <i class="bi bi-search"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control form-control-lg me-2" placeholder="Locations">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="form-group">
+                        <select class="form-select form-select-lg me-2">
+                            <option selected>Select Category</option>
+                            <option value="1">Mobiles</option>
+                            <option value="2">Electronics</option>
+                            <option value="3">Vehicles</option>
+                        </select>
+                        <i class="bi bi-stack"></i>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-lg"><i class="bi bi-search"></i>Search</button>
+                </form>
+                <div class="row w-100 text-center">
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-phone fs-2"></i>
+                            <h6>Mobiles</h6>
+                            <small class="text-muted">69,590 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-tv fs-2"></i>
+                            <h6>Electronics</h6>
+                            <small class="text-muted">65,401 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-car-front fs-2"></i>
+                            <h6>Vehicles</h6>
+                            <small class="text-muted">24,296 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-house fs-2"></i>
+                            <h6>Property</h6>
+                            <small class="text-muted">15,374 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-wrench fs-2"></i>
+                            <h6>Essentials</h6>
+                            <small class="text-muted">4,391 ads</small>
+                        </a>
+                    </div>
+                    <div class="col-lg-2 col-md-4 col-6 mb-3 category_box">
+                        <a href="#">
+                            <i class="bi bi-house-door fs-2"></i>
+                            <h6>Home & Living</h6>
+                            <small class="text-muted">1,884 ads</small>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</div>
+<!-- hero_slider -->
+
+
+<!-- How It Works Section -->
+<section class="how-it-works">
+    <div class="container text-center">
+        <h2 class="mb-5">How it Work</h2>
+        <div class="row justify-content-center align-items-stretch">
+            <!-- Step 1 -->
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="icon mb-4">
+                            <img src="images/user-plus-duotone.svg">
+                        </div>
+                        <h3 class="num pe-3 display-2">01</h3>
+                        <h5 class="card-title fw-bold">Create Account</h5>
+                        <p class="card-text text-muted">Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae. Donec non lorem erat.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 2 -->
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="icon mb-4">
+                            <img src="images/Notepad.svg">
+                        </div>
+                        <h3 class="num pe-3 display-2">02</h3>
+                        <h5 class="card-title fw-bold">Post a Ad</h5>
+                        <p class="card-text text-muted">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla pretium congue eros, nec rhoncus mi.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Step 3 -->
+            <div class="col-md-4 mb-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body p-4">
+                        <div class="icon mb-4">
+                            <img src="images/package-duotone.svg">
+                        </div>
+                        <h3 class="num pe-3 display-2">03</h3>
+                        <h5 class="card-title fw-bold">Start Earning</h5>
+                        <p class="card-text text-muted">Vestibulum quis consectetur est. Fusce hendrerit neque at facilisis facilisis. Nulla aliquam purus.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Ads Section -->
+<section class="featured-ads">
+    <div class="container">
+        <h2 class="fw-bold text-center mb-5">Featured Ads</h2>
+        <div class="row g-4">
+            <!-- Ad Card -->
+            <div class="col-md-12 col-lg-6">
+                <div class="ad-card">
+                    <img src="images/img1.png" alt="Ad Image">
+                    <div class="badge urgent">Urgent</div>
+                    <div class="content">
+                        <div>
+                            <div class="d-flex gap-2 align-items-strech">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Vehicles</span>
+                                <span class="badge bg-danger"><i class="bi bi-star-fill me-1"></i>Member</span>
+                                <span class="badge bg-warning">Featured</span>
+                            </div>
+                            <h5 class="mt-3">Samsung Galaxy A22 2021</h5>
+                            <ul>
+                                <li><i class="bi bi-person"></i> Jerome Bell</li>
+                                <li><i class="bi bi-geo-alt"></i> United States</li>
+                                <li><i class="bi bi-clock"></i> 2 hours ago</li>
+                            </ul>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center card_bottom">
+                            <span class="text-danger fs-5">$5200</span>
+                            <button class="heart_btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Ad Card -->
+            <div class="col-md-12 col-lg-6">
+                <div class="ad-card">
+                    <img src="images/img2.png" alt="Ad Image">
+                    <div class="content">
+                        <div>
+                            <div class="d-flex gap-2 align-items-strech">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Vehicles</span>
+                                <span class="badge bg-danger"><i class="bi bi-star-fill me-1"></i>Member</span>
+                                <span class="badge bg-warning">Featured</span>
+                            </div>
+                            <h5 class="mt-3">Samsung Galaxy A22 2021</h5>
+                            <ul>
+                                <li><i class="bi bi-person"></i> Jerome Bell</li>
+                                <li><i class="bi bi-geo-alt"></i> United States</li>
+                                <li><i class="bi bi-clock"></i> 2 hours ago</li>
+                            </ul>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center card_bottom">
+                            <span class="text-danger fs-5">$5200</span>
+                            <button class="heart_btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Ad Card -->
+            <div class="col-md-12 col-lg-6">
+                <div class="ad-card">
+                    <img src="images/img3.png" alt="Ad Image">
+                    <div class="content">
+                        <div>
+                            <div class="d-flex gap-2 align-items-strech">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Vehicles</span>
+                                <span class="badge bg-danger"><i class="bi bi-star-fill me-1"></i>Member</span>
+                                <span class="badge bg-warning">Featured</span>
+                            </div>
+                            <h5 class="mt-3">Samsung Galaxy A22 2021</h5>
+                            <ul>
+                                <li><i class="bi bi-person"></i> Jerome Bell</li>
+                                <li><i class="bi bi-geo-alt"></i> United States</li>
+                                <li><i class="bi bi-clock"></i> 2 hours ago</li>
+                            </ul>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center card_bottom">
+                            <span class="text-danger fs-5">$5200</span>
+                            <button class="heart_btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Ad Card -->
+            <div class="col-md-12 col-lg-6">
+                <div class="ad-card">
+                    <img src="images/img4.png" alt="Ad Image">
+                    <div class="content">
+                        <div>
+                            <div class="d-flex gap-2 align-items-strech">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Vehicles</span>
+                                <span class="badge bg-danger"><i class="bi bi-star-fill me-1"></i>Member</span>
+                                <span class="badge bg-warning">Featured</span>
+                            </div>
+                            <h5 class="mt-3">Samsung Galaxy A22 2021</h5>
+                            <ul>
+                                <li><i class="bi bi-person"></i> Jerome Bell</li>
+                                <li><i class="bi bi-geo-alt"></i> United States</li>
+                                <li><i class="bi bi-clock"></i> 2 hours ago</li>
+                            </ul>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center card_bottom">
+                            <span class="text-danger fs-5">$5200</span>
+                            <button class="heart_btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Ad Card -->
+            <div class="col-md-12 col-lg-6">
+                <div class="ad-card">
+                    <img src="images/img5.png" alt="Ad Image">
+                    <div class="content">
+                        <div>
+                            <div class="d-flex gap-2 align-items-strech">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Vehicles</span>
+                                <span class="badge bg-danger"><i class="bi bi-star-fill me-1"></i>Member</span>
+                                <span class="badge bg-warning">Featured</span>
+                            </div>
+                            <h5 class="mt-3">Samsung Galaxy A22 2021</h5>
+                            <ul>
+                                <li><i class="bi bi-person"></i> Jerome Bell</li>
+                                <li><i class="bi bi-geo-alt"></i> United States</li>
+                                <li><i class="bi bi-clock"></i> 2 hours ago</li>
+                            </ul>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center card_bottom">
+                            <span class="text-danger fs-5">$5200</span>
+                            <button class="heart_btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Ad Card -->
+            <div class="col-md-12 col-lg-6">
+                <div class="ad-card">
+                    <img src="images/img6.png" alt="Ad Image">
+                    <div class="content">
+                        <div>
+                            <div class="d-flex gap-2 align-items-strech">
+                                <span class="badge p-0"><i class="bi bi-stack me-1"></i>Vehicles</span>
+                                <span class="badge bg-danger"><i class="bi bi-star-fill me-1"></i>Member</span>
+                                <span class="badge bg-warning">Featured</span>
+                            </div>
+                            <h5 class="mt-3">Samsung Galaxy A22 2021</h5>
+                            <ul>
+                                <li><i class="bi bi-person"></i> Jerome Bell</li>
+                                <li><i class="bi bi-geo-alt"></i> United States</li>
+                                <li><i class="bi bi-clock"></i> 2 hours ago</li>
+                            </ul>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center card_bottom">
+                            <span class="text-danger fs-5">$5200</span>
+                            <button class="heart_btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-5">
+            <a href="#" class="btn btn-lg">View All<i class="bi bi-arrow-right ms-2"></i></a>
+        </div>
+    </div>
+</section>
+<!-- Restaurant Promotion Section -->
+<section class="restaurant-promotion">
+    <!-- Background Video -->
+    <div class="promotion-bg">
+        <!-- <iframe src="https://www.youtube.com/embed/rO900sEzAzg?autoplay=1&mute=1&loop=1&playlist=rO900sEzAzg&controls=0&showinfo=0&modestbranding=1" frameborder="0" allow="autoplay; fullscreen; mute;" allowfullscreen class="promotion-video"></iframe> -->
+        <img src="images/res_bg.png" class="promotion-img">
+    </div>
+    <div class="overlay"></div>
+    <div class="container h-100 d-flex align-items-center justify-content-between text-white position-relative">
+        <div class="promo-text">
+            <h2 class="fw-bold">Explore Your Favorite Restaurant Lists</h2>
+            <p class="mt-3">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque. Start From: <span class="fw-bold">$200.00</span></p>
+            <a href="#" class="btn btn-light mt-3">Browse More</a>
+        </div>
+        <div class="promo-video">
+            <div class="promo-play d-flex align-items-center justify-content-center"  data-bs-toggle="modal" data-bs-target="#videoModal">
+                <i class="bi bi-play-fill"></i>
+            </div>
+        </div>
+        <!-- Video Modal -->
+        <div class="modal fade" id="videoModal" tabindex="-1" aria-labelledby="videoModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-body p-0">
+                        <div class="ratio ratio-16x9">
+                            <iframe  src="https://www.youtube.com/embed/MLpWrANjFbI?si=Nb_HsOySEjhhQ_UL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                    <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Popular Locations Section -->
+<section class="popular-locations">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Popular Locations</h2>
+        <div class="row g-4">
+            <!-- Location Card 1 -->
+            <div class="col-6 col-md-3">
+                <div class="location-card text-center">
+                    <img src="images/location_1.png" alt="Las Vegas">
+                    <h5 class="fw-bold">Las Vegas, USA</h5>
+                    <p class="text-muted small">4,391 Ads</p>
+                </div>
+            </div>
+            <!-- Location Card 2 -->
+            <div class="col-6 col-md-3">
+                <div class="location-card text-center">
+                    <img src="images/location_2.png" alt="New York">
+                    <h5 class="fw-bold">New York, USA</h5>
+                    <p class="text-muted small">4,391 Ads</p>
+                </div>
+            </div>
+            <!-- Location Card 3 -->
+            <div class="col-6 col-md-3">
+                <div class="location-card text-center">
+                    <img src="images/location_3.png" alt="Mumbai">
+                    <h5 class="fw-bold">Mumbai, India</h5>
+                    <p class="text-muted small">4,391 Ads</p>
+                </div>
+            </div>
+            <!-- Location Card 4 -->
+            <div class="col-6 col-md-3">
+                <div class="location-card text-center">
+                    <img src="images/location_4.png" alt="Dublin">
+                    <h5 class="fw-bold">Dublin, Ireland</h5>
+                    <p class="text-muted small">4,391 Ads</p>
+                </div>
+            </div>
+            <!-- Location Card 5 -->
+            <div class="col-6 col-md-3">
+                <div class="location-card text-center">
+                    <img src="images/location_5.png" alt="Manila">
+                    <h5 class="fw-bold">Manila, Philippines</h5>
+                    <p class="text-muted small">4,391 Ads</p>
+                </div>
+            </div>
+            <!-- Location Card 6 -->
+            <div class="col-6 col-md-3">
+                <div class="location-card text-center">
+                    <img src="images/location_6.png" alt="Bangkok">
+                    <h5 class="fw-bold">Bangkok, Thailand</h5>
+                    <p class="text-muted small">4,391 Ads</p>
+                </div>
+            </div>
+            <!-- Location Card 7 -->
+            <div class="col-6 col-md-3">
+                <div class="location-card text-center">
+                    <img src="images/location_7.png" alt="Kuala Lumpur">
+                    <h5 class="fw-bold">Kuala Lumpur, Malaysia</h5>
+                    <p class="text-muted small">4,391 Ads</p>
+                </div>
+            </div>
+            <!-- Location Card 8 -->
+            <div class="col-6 col-md-3">
+                <div class="location-card text-center">
+                    <img src="images/location_8.png" alt="Jakarta">
+                    <h5 class="fw-bold">Jakarta, Indonesia</h5>
+                    <p class="text-muted small">4,391 Ads</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Recently Posted Ads Section -->
+<section class="recent-ads">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Recently Posted Ads</h2>
+        <div class="row g-4">
+            <!-- Ad Card 1 -->
+            <div class="col-md-3">
+                <div class="ad-card vertical">
+                    <div class="badge urgent">Urgent</div>
+                    <img src="images/img3.png" alt="Toyota Fielder" class="rounded-top img-fluid">
+                    <div class="content p-3">
+                        <span class="badge p-0"><i class="bi bi-stack me-1"></i>Education</span>
+                        <h5 class="mt-3 mb-3">Toyota Fielder G HYBRID WXB PE...</h5>
+                        <div class="d-flex justify-content-between align-items-center card_bottom">
+                            <ul class="list-inline text-muted small mb-2">
+                                <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger">$220.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Ad Card 2 -->
+            <div class="col-md-3">
+                <div class="ad-card vertical">
+                    <img src="images/img4.png" alt="Canon EOS Rebel" class="rounded-top img-fluid">
+                    <div class="content p-3">
+                        <span class="badge p-0"><i class="bi bi-stack me-1"></i>Vehicles</span>
+                        <h5 class="mt-3 mb-3">Canon EOS Rebel SL3 / EOS 250D</h5>
+                        <div class="d-flex justify-content-between align-items-center card_bottom">
+                            <ul class="list-inline text-muted small mb-2">
+                                <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger">$220.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Ad Card 3 -->
+            <div class="col-md-3">
+                <div class="ad-card vertical">
+                    <img src="images/img5.png" alt="iPhone 7 Plus" class="rounded-top img-fluid">
+                    <div class="content p-3">
+                        <span class="badge p-0"><i class="bi bi-stack me-1"></i>Education</span>
+                        <h5 class="mt-3 mb-3">Apple iPhone 7 Plus (32 GB) Hot...</h5>
+                        <div class="d-flex justify-content-between align-items-center card_bottom">
+                            <ul class="list-inline text-muted small mb-2">
+                                <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger">$220.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Ad Card 4 -->
+            <div class="col-md-3">
+                <div class="ad-card vertical">
+                    <div class="badge urgent">Urgent</div>
+                    <img src="images/img6.png" alt="Dormak Lift" class="rounded-top img-fluid">
+                    <div class="content p-3">
+                        <span class="badge p-0"><i class="bi bi-stack me-1"></i>Business Industry</span>
+                        <h5 class="mt-3 mb-3">DORMAK Lift, 06 Person 07 Stops</h5>
+                        <div class="d-flex justify-content-between align-items-center card_bottom">
+                            <ul class="list-inline text-muted small mb-2">
+                                <li class="list-inline-item"><i class="bi bi-geo-alt"></i> Maine</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="text-danger">$220.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="ad_register">
+    <img src="images/Ads.png">
+    <div class="container">
+        <div class="row">
+            <a href="#" class="btn">Registr Now</a>
+        </div>
+    </div>
+</div>
+<!-- Pricing Section -->
+<section class="pricing-section">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-4">Most Affordable Package</h2>
+        <div class="d-flex justify-content-center mb-5">
+            <div class="btn-group" role="group" aria-label="Pricing toggle">
+                <button type="button" class="btn btn-outline-dark" id="monthly-btn">Monthly</button>
+                <button type="button" class="btn btn-outline-dark active" id="yearly-btn">Yearly</button>
+                <button type="button" class="btn btn-outline-dark" id="lifetime-btn">Lifetime</button>
+            </div>
+        </div>
+        <div class="row g-4">
+            <!-- Silver Package -->
+            <div class="col-md-4">
+                <div class="card p-4">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center g-4 mb-3">
+                            <div class="icon">
+                                <img src="images/Symbol.svg">
+                            </div>
+                            <h5 class="card-title fw-bold mb-0">Silver</h5>
+                        </div>
+                        <h2 class="fw-bold mt-3 price-text" data-monthly="$9.99" data-yearly="$99" data-lifetime="$299">$99 <small class="text-muted">/ Yearly</small></h2>
+                        <p>What's Included</p>
+                        <ul class="text-start">
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Listings (3)</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Images Per Listings (3)</li>
+                            <li><i class="bi bi-x-circle-fill text-danger"></i> Enquiry Form</li>
+                            <li><i class="bi bi-x-circle-fill text-danger"></i> Video</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Amenities Per Listing (3)</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Features Per Listing (3)</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-dark mt-3">Purchase</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Gold Package -->
+            <div class="col-md-4">
+                <div class="card p-4 bg-dark text-white">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center g-4 mb-3">
+                            <div class="icon">
+                                <img src="images/Symbol.svg">
+                            </div>
+                            <h5 class="card-title fw-bold mb-0">Gold <span>Popular</span></h5>
+                        </div>
+                        <h2 class="fw-bold mt-3 price-text" data-monthly="$19.99" data-yearly="$199" data-lifetime="$599">$199 <small class="text-muted">/ Yearly</small></h2>
+                        <p>What's Included</p>
+                        <ul class="text-start">
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Listings (5)</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Images Per Listings (5)</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Enquiry Form</li>
+                            <li><i class="bi bi-x-circle-fill text-danger"></i> Video</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Amenities Per Listing (5)</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Features Per Listing (5)</li>
+                        </ul>
+                        <a href="#" class="btn btn-light mt-3">Purchase</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Platinum Package -->
+            <div class="col-md-4">
+                <div class="card p-4">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center g-4 mb-3">
+                            <div class="icon">
+                                <img src="images/Symbol.svg">
+                            </div>
+                            <h5 class="card-title fw-bold mb-0">Platinum</h5>
+                        </div>
+                        <h2 class="fw-bold mt-3 price-text" data-monthly="$29.99" data-yearly="$299" data-lifetime="$999">$299 <small class="text-muted">/ Yearly</small></h2>
+                        <p>What's Included</p>
+                        <ul class="text-start">
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Listings (10)</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Images Per Listings (10)</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Enquiry Form</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Video</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Amenities Per Listing (10)</li>
+                            <li><i class="bi bi-check-circle-fill text-success"></i> Features Per Listing (10)</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-dark mt-3">Purchase</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Client Testimonials Section -->
+<section class="testimonials-section">
+    <div class="container">
+        <div class="row align-items-center">
+            <!-- Left Side: Testimonials -->
+            <div class="col-lg-7">
+                <div class="text">
+                    <h2 class="fw-bold">What Clients Say About Tqnia Packages</h2>
+                    <p class="text-muted mb-4">
+                        Proin adipiscing porta tellus, ut feugiat nibh adipiscing amet. In eu justo a felis faucibus 
+                        vel vestibulum ante ipsum primis in faucibus.
+                    </p>
+                </div>
+                <!-- Testimonials Carousel -->
+                <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <!-- Testimonial Pair 1 -->
+                        <div class="carousel-item active">
+                            <div class="row g-3">
+                                <!-- Testimonial 1 -->
+                                <div class="col-6">
+                                    <div class="testimonial-card">
+                                        <p class="mb-0">
+                                            <i class="bi bi-quote"></i> User-friendly interface makes finding local 
+                                            businesses a breeze. Highly recommend for services or products nearby.
+                                        </p>
+                                        <div class="d-flex align-items-center client_info">
+                                            <img src="images/client_1.png" alt="Jennifer Lee" class="rounded-circle me-3">
+                                            <div>
+                                                <h6 class="fw-bold mb-0">Jennifer Lee</h6>
+                                                <small class="text-muted">Freelance Photographer</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Testimonial 2 -->
+                                <div class="col-6">
+                                    <div class="testimonial-card">
+                                        <p class="mb-0">
+                                            <i class="bi bi-quote"></i> Comprehensive listings with detailed information 
+                                            and reviews help in making informed decisions. A must-use for discovering trusted local businesses.
+                                        </p>
+                                        <div class="d-flex align-items-center client_info">
+                                            <img src="images/client_1.png" alt="Michael Collins" class="rounded-circle me-3">
+                                            <div>
+                                                <h6 class="fw-bold mb-0">Michael Collins</h6>
+                                                <small class="text-muted">Marketing Manager</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonial Pair 2 -->
+                        <div class="carousel-item">
+                            <div class="row g-3">
+                                <!-- Testimonial 3 -->
+                                <div class="col-6">
+                                    <div class="testimonial-card">
+                                        <p class="mb-0">
+                                            <i class="bi bi-quote"></i> This platform is fantastic! It helped me find 
+                                            reliable businesses in no time.
+                                        </p>
+                                        <div class="d-flex align-items-center client_info">
+                                            <img src="images/client_1.png" alt="Anna Taylor" class="rounded-circle me-3">
+                                            <div>
+                                                <h6 class="fw-bold mb-0">Anna Taylor</h6>
+                                                <small class="text-muted">Entrepreneur</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Testimonial 4 -->
+                                <div class="col-6">
+                                    <div class="testimonial-card">
+                                        <p class="mb-0">
+                                            <i class="bi bi-quote"></i> I’ve recommended this platform to everyone 
+                                            I know. It’s just that good!
+                                        </p>
+                                        <div class="d-flex align-items-center client_info">
+                                            <img src="images/client_1.png" alt="David Kim" class="rounded-circle me-3">
+                                            <div>
+                                                <h6 class="fw-bold mb-0">David Kim</h6>
+                                                <small class="text-muted">Designer</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Carousel Controls -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon rounded-circle" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon rounded-circle" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <!-- Right Side: Image -->
+            <div class="col-lg-5">
+                <img src="images/Component_1.png" alt="Client" class="img-fluid">
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Blog Section -->
+<section class="blog-main-section">
+    <div class="container">
+        <h2 class="fw-bold mb-5">Read our latest blogs</h2>
+        <div class="row g-4">
+            <!-- Blog Card 1 -->
+            <div class="col-md-4">
+                <div class="blog-card">
+                    <div class="img_box">
+                        <img src="images/blog1.png" alt="Blog Image" class="img-fluid">
+                    </div>
+                    <div class="p-3">
+                        <h5 class="fw-bold">From Seedling to Skyline: Nurturing Small Businesses</h5>
+                        <p class="text-muted small mb-3">
+                            In the vast landscape of commerce, small businesses stand as beacons of innovation,...
+                        </p>
+                        <a href="#" class="text-dark fw-bold text-decoration-none">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Blog Card 2 -->
+            <div class="col-md-4">
+                <div class="blog-card">
+                    <div class="img_box">
+                        <img src="images/blog2.png" alt="Blog Image" class="img-fluid">
+                    </div>
+                    <div class="p-3">
+                        <h5 class="fw-bold">Boost Your Local Business: Essential Tips for Success</h5>
+                        <p class="text-muted small mb-3">
+                            In today’s competitive market, local businesses face numerous challenges in attracting and...
+                        </p>
+                        <a href="#" class="text-dark fw-bold text-decoration-none">Read More</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Blog Card 3 -->
+            <div class="col-md-4">
+                <div class="blog-card">
+                    <div class="img_box">
+                        <img src="images/blog3.png" alt="Blog Image" class="img-fluid">
+                    </div>
+                    <div class="p-3">
+                        <h5 class="fw-bold">Unleashing the Power of Business Optimization</h5>
+                        <p class="text-muted small mb-3">
+                            In today’s rapidly evolving business landscape, the quest for optimization has become paramount...
+                        </p>
+                        <a href="#" class="text-dark fw-bold text-decoration-none">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Premium Membership CTA Section -->
+<div class="container py-5">
+    <div class="premium-cta-section">
+        <div class="row align-items-center gap-4">
+            <!-- Left Side: Text -->
+            <div class="col-md-5 col-sm-7">
+                <h2 class="fw-bold text-white">Get Premium Membership</h2>
+                <hr>
+                <p class="text-white-50 mb-0">
+                    Vestibulum consectetur placerat tellus. Sed faucibus fermentum purus, at facilisis neque auctor.
+                </p>
+            </div>
+            <!-- Right Side: Button -->
+            <div class="col-md-7 col-sm-5 text-md-end text-center">
+                <a href="#" class="btn btn-light">Get Membership</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer Section -->
+<footer class="footer-section py-5 text-light">
+    <div class="container">
+        <div class="row gy-4">
+            <!-- Logo and Address -->
+            <div class="col-md-3">
+                <img src="images/logo.png" class="footer_logo">
+                <p class="text-white">
+                    4517 Washington Ave. Manchester,
+                    Kentucky 39495<br>
+                    Phone: (405) 555-0128<br>
+                    Mail: <a href="mailto:adfinity@gmail.com" class="text-light">adfinity@gmail.com</a>
+                </p>
+            </div>
+            <!-- Supports Links -->
+            <div class="col-md-2">
+                <h6 class="text-white">Supports</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light">Contact</a></li>
+                    <li><a href="#" class="text-light">FAQs</a></li>
+                    <li><a href="#" class="text-light">Pricing Plans</a></li>
+                    <li><a href="#" class="text-light">Sitemap</a></li>
+                </ul>
+            </div>
+            <!-- Quick Links -->
+            <div class="col-md-2">
+                <h6 class="text-white">Quick Links</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="#" class="text-light">About</a></li>
+                    <li><a href="#" class="text-light">Get Membership</a></li>
+                    <li><a href="#" class="text-light">Post a Ads</a></li>
+                    <li><a href="#" class="text-light">Blog</a></li>
+                </ul>
+            </div>
+            <!-- Categories -->
+            <div class="col-md-2">
+                <h6 class="text-white">Category</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="#" class="text-light">Mobile</a></li>
+                    <li><a href="#" class="text-light">Electronics</a></li>
+                    <li><a href="#" class="text-light">Vehicles</a></li>
+                    <li><a href="#" class="text-light">Property</a></li>
+                </ul>
+            </div>
+            <!-- Download App & Social Media -->
+            <div class="col-md-3">
+                <h6 class="text-white">Download our app</h6>
+                <div class="d-flex align-items-center mb-4">
+                    <a href="#" class="me-2">
+                        <img src="images/google_play.png" alt="Google Play" class="img-fluid">
+                    </a>
+                    <a href="#">
+                        <img src="images/App_Store.png" alt="App Store" class="img-fluid">
+                    </a>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="text-light me-2"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-youtube"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-light"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Copyright Section -->
+<div class="copyright-section py-4 text-muted">
+    <div class="container d-flex justify-content-between align-items-center">
+        <p class="mb-0 small">
+            Adfinity - Classified Listing © 2024. Design by <a href="#" class="text-dark">TQniait</a>.
+        </p>
+        <ul class="list-inline mb-0 small">
+            <li class="list-inline-item">
+                <a href="#">Privacy Policy</a>
+            </li>
+            <li class="list-inline-item">|</li>
+            <li class="list-inline-item">
+                <a href="#">Terms & Conditions</a>
+            </li>
+        </ul>
+        <a href="#header" class="btn totop"><i class="bi bi-arrow-up-short"></i></a>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="js/wow.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/owl.carousel2.thumbs@0.1.8/dist/owl.carousel2.thumbs.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  	<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Directory</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- bootstrap rtl  -->
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.rtl.min.css" integrity="sha384-gXt9imSW0VcJVHezoNQsP+TNrjYXoGcrqBZJpry9zJt8PCQjobwmhMGaDHTASo9N" crossorigin="anonymous"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"/>
+    <link href="css/main.css" rel="stylesheet" media="all">
+    <link href="css/animate.css" rel="stylesheet" media="all">
+    <link href="fonts/fontawesome-free-5.0.8/web-fonts-with-css/css/fontawesome-all.min.css" rel="stylesheet" media="all">
+    <!-- Add Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+    <!-- add Nunito+Sans font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-dark" id="header">
+  <div class="container">
+    <a class="navbar-brand" href="javascript:void(0)"><img src="images/logo.png"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"><i class="bi bi-list"></i></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav">
+        <li class="nav-item active">
+          <a class="nav-link" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Listing</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Pricing</a>
+        </li>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="pagesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Pages
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="pagesDropdown">
+                <li><a class="dropdown-item" href="#">page 1</a></li>
+                <li><a class="dropdown-item" href="#">page 2</a></li>
+                <li><a class="dropdown-item" href="#">page 3</a></li>
+            </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Contact</a>
+        </li>
+      </ul>
+    </div>
+    <div class="ms-auto d-flex nav_left">
+          <!-- <a href="#" class="btn btn-primary ms-auto">Sign In</a> -->
+          <div class="ms-auto">
+              <a href="#" class="btn btn-primary">Logout</a>
+              <a href="#"><img src="images/user.png" class="login_user ms-2"></a>
+          </div>
+          <div class="dropdown">
+            <button class="btn btn-dark dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                <img src="images/en_flag.svg" alt="US Flag" class="flag-icon">
+                Eng
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <img src="images/en_flag.svg" alt="US Flag" class="flag-icon">
+                        English
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="#">
+                        <img src="images/flag_ar.webp" alt="arabic Flag" class="flag-icon">
+                        Arabic
+                    </a>
+                </li>
+            </ul>
+        </div>
+      </div>
+  </div>
+</nav>
+<!-- end nav -->
+
+<!-- profile section -->
+
+<section class="profile">
+  <div class="container">
+      <div class="row">
+        <!-- Sidebar Tabs -->
+        <div class="col-lg-3 col-md-4">
+            <div class="sidebar">
+                <div class="profile-overview">
+                    <img src="images/user.png" alt="User" class="profile-pic">
+                    <h5 class="username">Michael Williams</h5>
+                    <p class="email">m.williams@example.com</p>
+                </div>
+                <ul class="nav flex-column nav-tabs" id="profileTabs" role="tablist">
+                  <li class="nav-item">
+                      <a class="nav-link active" id="profile-tab" href="profile.html">
+                          <i class="bi bi-person"></i> My Profile
+                      </a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" id="listings-tab" href="profile_listings.html">
+                          <i class="bi bi-list-ul"></i> My Listings
+                      </a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" id="reviews-tab" href="profile_Reviews.html">
+                          <i class="bi bi-star"></i> Reviews
+                      </a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" id="favorites-tab" href="profile_favorites.html">
+                          <i class="bi bi-heart"></i> Favorites
+                      </a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" id="payment-tab" href="profile_Payment.html">
+                          <i class="bi bi-credit-card"></i> Payment Details
+                      </a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" id="settings-tab" href="profile_settings.html">
+                          <i class="bi bi-gear"></i> Account Settings
+                      </a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" id="help-tab" href="profile_help.html">
+                          <i class="bi bi-question-circle"></i> Help Center
+                      </a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" href="#">
+                          <i class="bi bi-box-arrow-right"></i> Log out
+                      </a>
+                  </li>
+              </ul>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="col-lg-9 col-md-8">
+            <div id="listings">
+                <div class="my-listings-container">
+                  <div class="listings-header d-flex justify-content-between align-items-center mb-4">
+                      <h2>My listings</h2>
+                  </div>
+                  <!-- Tabs  -->
+                  <div class="sup-tabs mb-3">
+                      <ul class="nav nav-pills">
+                          <li class="nav-item">
+                              <a class="nav-link active" data-bs-toggle="tab" href="#published">Published (3)</a>
+                          </li>
+                          <li class="nav-item">
+                              <a class="nav-link" data-bs-toggle="tab" href="#drafts">Drafts (2)</a>
+                          </li>
+                          <li class="nav-item">
+                              <a class="nav-link" data-bs-toggle="tab" href="#archived">Archived (0)</a>
+                          </li>
+                      </ul>
+                  </div>
+
+                  <!-- Tab Content -->
+                  <div class="tab-content">
+                      <!-- Published Listings -->
+                      <div class="tab-pane fade show active" id="published">
+                        <!-- Actions -->
+                        <div class="tabs-actions d-flex justify-content-between align-items-center mb-3">
+                            <div class="d-flex align-items-center gap-4 gap-sm-2 flex-wrap">
+                                <label class="d-flex" for="select-all">
+                                  <input class="form-check-input me-3 me-sm-1" type="checkbox" id="select-all"> select all
+                                </label>
+                                <a href="#"><i class="fas fa-bolt me-1"></i>Promote</a>
+                                <a href="#"><i class="fas fa-archive me-1"></i>Move to archive</a>
+                                <a href="#" class="text-danger"><i class="far fa-trash-alt me-1"></i>Delete</a>
+                            </div>
+                        </div>
+                        <label class="d-flex mb-3">
+                          <input type="checkbox" class="form-check-input align-self-center me-3 me-sm-1">
+                          <div class="listing-item d-flex">
+                              <div class="listing-image">
+                                  <img src="images/listing_1.png" alt="Listing 1">
+                              </div>
+                              <div class="listing-details">
+                                  <span class="badge">For rent</span>
+                                  <h3>$2,500</h3>
+                                  <p>40 S 9th St, Brooklyn, NY 11249</p>
+                                  <span class="size">97 sq.m</span>
+                              </div>
+                              <div class="listing-actions text-end">
+                                  <span class="created-date">Created: 05/10/2024</span>
+                                  <div class="d-flex justify-content-end align-items-center gap-2 mt-2">
+                                      <button class="btn btn-light btn-sm">Statistics</button>
+                                      <button class="btn btn-light btn-sm"><i class="bi bi-gear"></i></button>
+                                  </div>
+                                  <div class="listing-stats mt-2">
+                                      <span><i class="bi bi-eye"></i> 1246</span>
+                                      <span><i class="bi bi-heart"></i> 8</span>
+                                      <span><i class="bi bi-telephone"></i> 23</span>
+                                  </div>
+                              </div>
+                          </div>
+                        </label>
+                        <label class="d-flex mb-3">
+                          <input type="checkbox" class="form-check-input align-self-center me-3 me-sm-1">
+                          <div class="listing-item d-flex">
+                              <div class="listing-image">
+                                  <img src="images/listing_2.png" alt="Listing 1">
+                              </div>
+                              <div class="listing-details">
+                                  <span class="badge">For rent</span>
+                                  <h3>$2,500</h3>
+                                  <p>40 S 9th St, Brooklyn, NY 11249</p>
+                                  <span class="size">97 sq.m</span>
+                              </div>
+                              <div class="listing-actions text-end">
+                                  <span class="created-date">Created: 05/10/2024</span>
+                                  <div class="d-flex justify-content-end align-items-center gap-2 mt-2">
+                                      <button class="btn btn-light btn-sm">Statistics</button>
+                                      <button class="btn btn-light btn-sm"><i class="bi bi-gear"></i></button>
+                                  </div>
+                                  <div class="listing-stats mt-2">
+                                      <span><i class="bi bi-eye"></i> 1246</span>
+                                      <span><i class="bi bi-heart"></i> 8</span>
+                                      <span><i class="bi bi-telephone"></i> 23</span>
+                                  </div>
+                              </div>
+                          </div>
+                        </label>
+                        <label class="d-flex mb-3">
+                          <input type="checkbox" class="form-check-input align-self-center me-3 me-sm-1">
+                          <div class="listing-item d-flex">
+                              <div class="listing-image">
+                                  <img src="images/property_1.png" alt="Listing 1">
+                              </div>
+                              <div class="listing-details">
+                                  <span class="badge">For rent</span>
+                                  <h3>$2,500</h3>
+                                  <p>40 S 9th St, Brooklyn, NY 11249</p>
+                                  <span class="size">97 sq.m</span>
+                              </div>
+                              <div class="listing-actions text-end">
+                                  <span class="created-date">Created: 05/10/2024</span>
+                                  <div class="d-flex justify-content-end align-items-center gap-2 mt-2">
+                                      <button class="btn btn-light btn-sm">Statistics</button>
+                                      <button class="btn btn-light btn-sm"><i class="bi bi-gear"></i></button>
+                                  </div>
+                                  <div class="listing-stats mt-2">
+                                      <span><i class="bi bi-eye"></i> 1246</span>
+                                      <span><i class="bi bi-heart"></i> 8</span>
+                                      <span><i class="bi bi-telephone"></i> 23</span>
+                                  </div>
+                              </div>
+                          </div>
+                        </label>
+                      </div>
+
+                      <!-- Draft Listings -->
+                      <div class="tab-pane fade" id="drafts">
+                        <!-- Actions -->
+                        <div class="tabs-actions d-flex justify-content-between align-items-center mb-3">
+                            <div class="d-flex align-items-center gap-4 flex-wrap">
+                                <label class="d-flex" for="select-all">
+                                  <input class="form-check-input me-3 me-sm-1" type="checkbox" id="select-all"> select all
+                                </label>
+                                <a href="#"><i class="fas fa-bolt me-1"></i>Promote</a>
+                                <a href="#"><i class="fas fa-archive me-1"></i>Move to archive</a>
+                                <a href="#" class="text-danger"><i class="far fa-trash-alt me-1"></i>Delete</a>
+                            </div>
+                        </div>
+                          <label class="d-flex mb-3">
+                          <input type="checkbox" class="form-check-input align-self-center me-3 me-sm-1">
+                          <div class="listing-item d-flex">
+                              <div class="listing-image">
+                                  <img src="images/listing_1.png" alt="Listing 1">
+                              </div>
+                              <div class="listing-details">
+                                  <span class="badge">For rent</span>
+                                  <h3>$2,500</h3>
+                                  <p>40 S 9th St, Brooklyn, NY 11249</p>
+                                  <span class="size">97 sq.m</span>
+                              </div>
+                              <div class="listing-actions text-end">
+                                  <span class="created-date">Created: 05/10/2024</span>
+                                  <div class="d-flex justify-content-end align-items-center gap-2 mt-2">
+                                      <button class="btn btn-light btn-sm">publish</button>
+                                      <button class="btn btn-light btn-sm"><i class="bi bi-gear"></i></button>
+                                  </div>
+                                  <div class="listing-stats mt-2">
+                                      <span><i class="bi bi-eye"></i> 1246</span>
+                                      <span><i class="bi bi-heart"></i> 8</span>
+                                      <span><i class="bi bi-telephone"></i> 23</span>
+                                  </div>
+                              </div>
+                          </div>
+                        </label>
+                        <label class="d-flex mb-3">
+                          <input type="checkbox" class="form-check-input align-self-center me-3 me-sm-1">
+                          <div class="listing-item d-flex">
+                              <div class="listing-image">
+                                  <img src="images/listing_2.png" alt="Listing 1">
+                              </div>
+                              <div class="listing-details">
+                                  <span class="badge">For rent</span>
+                                  <h3>$2,500</h3>
+                                  <p>40 S 9th St, Brooklyn, NY 11249</p>
+                                  <span class="size">97 sq.m</span>
+                              </div>
+                              <div class="listing-actions text-end">
+                                  <span class="created-date">Created: 05/10/2024</span>
+                                  <div class="d-flex justify-content-end align-items-center gap-2 mt-2">
+                                      <button class="btn btn-light btn-sm">Finish adn publish</button>
+                                      <button class="btn btn-light btn-sm"><i class="bi bi-gear"></i></button>
+                                  </div>
+                                  <div class="listing-stats mt-2">
+                                      <span><i class="bi bi-eye"></i> 1246</span>
+                                      <span><i class="bi bi-heart"></i> 8</span>
+                                      <span><i class="bi bi-telephone"></i> 23</span>
+                                  </div>
+                              </div>
+                          </div>
+                        </label>
+                      </div>
+
+                      <!-- Archived Listings -->
+                      <div class="tab-pane fade" id="archived">
+                          <h5>You have no archived ads</h5>
+                          <p>This means all your active ads are still visible to users. Archiving ads helps you retain your information even when it’s temporarily inactive.</p>
+                          <a href="#" class="btn btn-outline"><i class="fas fa-archive me-1"></i>Archive ad</a>
+                      </div>
+                  </div>
+              </div>
+            </div>
+            <!-- end listings tab -->
+        </div>
+      </div>
+  </div>
+</section>
+<!-- Footer Section -->
+<footer class="footer-section py-5 text-light">
+    <div class="container">
+        <div class="row gy-4">
+            <!-- Logo and Address -->
+            <div class="col-md-3">
+                <img src="images/logo.png" class="footer_logo">
+                <p class="text-white">
+                    4517 Washington Ave. Manchester,
+                    Kentucky 39495<br>
+                    Phone: (405) 555-0128<br>
+                    Mail: <a href="mailto:adfinity@gmail.com" class="text-light">adfinity@gmail.com</a>
+                </p>
+            </div>
+            <!-- Supports Links -->
+            <div class="col-md-2">
+                <h6 class="text-white">Supports</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light">Contact</a></li>
+                    <li><a href="#" class="text-light">FAQs</a></li>
+                    <li><a href="#" class="text-light">Pricing Plans</a></li>
+                    <li><a href="#" class="text-light">Sitemap</a></li>
+                </ul>
+            </div>
+            <!-- Quick Links -->
+            <div class="col-md-2">
+                <h6 class="text-white">Quick Links</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="#" class="text-light">About</a></li>
+                    <li><a href="#" class="text-light">Get Membership</a></li>
+                    <li><a href="#" class="text-light">Post a Ads</a></li>
+                    <li><a href="#" class="text-light">Blog</a></li>
+                </ul>
+            </div>
+            <!-- Categories -->
+            <div class="col-md-2">
+                <h6 class="text-white">Category</h6>
+                <ul class="list-unstyled small">
+                    <li><a href="#" class="text-light">Mobile</a></li>
+                    <li><a href="#" class="text-light">Electronics</a></li>
+                    <li><a href="#" class="text-light">Vehicles</a></li>
+                    <li><a href="#" class="text-light">Property</a></li>
+                </ul>
+            </div>
+            <!-- Download App & Social Media -->
+            <div class="col-md-3">
+                <h6 class="text-white">Download our app</h6>
+                <div class="d-flex align-items-center mb-4">
+                    <a href="#" class="me-2">
+                        <img src="images/google_play.png" alt="Google Play" class="img-fluid">
+                    </a>
+                    <a href="#">
+                        <img src="images/App_Store.png" alt="App Store" class="img-fluid">
+                    </a>
+                </div>
+                <div class="social-icons">
+                    <a href="#" class="text-light me-2"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-youtube"></i></a>
+                    <a href="#" class="text-light me-2"><i class="bi bi-linkedin"></i></a>
+                    <a href="#" class="text-light"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Copyright Section -->
+<div class="copyright-section py-4 text-muted">
+    <div class="container d-flex justify-content-between align-items-center">
+        <p class="mb-0 small">
+            Adfinity - Classified Listing © 2024. Design by <a href="#" class="text-dark">TQniait</a>.
+        </p>
+        <ul class="list-inline mb-0 small">
+            <li class="list-inline-item">
+                <a href="#">Privacy Policy</a>
+            </li>
+            <li class="list-inline-item">|</li>
+            <li class="list-inline-item">
+                <a href="#">Terms & Conditions</a>
+            </li>
+        </ul>
+        <a href="#header" class="btn totop"><i class="bi bi-arrow-up-short"></i></a>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+<script src="js/wow.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/owl.carousel2.thumbs@0.1.8/dist/owl.carousel2.thumbs.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+<script src="js/script.js"></script>
+<script>
+    
+    
+// Function to toggle password visibility
+function togglePasswordVisibility(inputId, toggleButtonId) {
+    const passwordField = document.getElementById(inputId);
+    const toggleButton = document.getElementById(toggleButtonId);
+
+    toggleButton.addEventListener("click", function () {
+        const icon = this.querySelector("i");
+        if (passwordField.type === "password") {
+            passwordField.type = "text"; // Show password
+            icon.classList.remove("bi-eye");
+            icon.classList.add("bi-eye-slash"); // Change icon
+        } else {
+            passwordField.type = "password"; // Hide password
+            icon.classList.remove("bi-eye-slash");
+            icon.classList.add("bi-eye"); // Revert icon
+        }
+    });
+}
+
+// Initialize toggles for both fields
+togglePasswordVisibility("password", "togglePassword");
+togglePasswordVisibility("newPassword", "togglenewPassword");
+togglePasswordVisibility("confirmPassword", "toggleConfirmPassword");
+
+</script>
+
+</body>
+</html>
